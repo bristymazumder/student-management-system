@@ -1,0 +1,12 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# VS Code settings
+.vscode/
+
+# PostgreSQL credentials or env files
+.env
+
+# Virtual environments
+venv/
